@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms qmoosa_ssv_validator_automation_reentrancy_blocked
+#print axioms qmoosa_ssv_validator_automation_underpaid_rejected
+#print axioms qmoosa_ssv_validator_automation_zero_owner_rejected
+#print axioms qmoosa_ssv_validator_automation_mint_preserves_cap
+#print axioms qmoosa_ssv_validator_automation_mint_conserves_supply_diff
+end LeanVerify
